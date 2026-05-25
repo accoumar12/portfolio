@@ -34,9 +34,9 @@
     },
     {
       // TODO: change this
-      name: "Into endurance sports",
+      name: "Into sports",
       description:
-        "When I'm not coding, you'll find me trail running or cycling. I find that the discipline from sports helps me in my work too.",
+        "When I'm not coding, you'll find me trail running, cycling, or doing CrossFit. I find that the discipline from sports helps me in my work too.",
     },
   ];
 </script>
